@@ -1,0 +1,8 @@
+Frozen at 2026-12-12T06:34:45+00:00 after tuning on the 72 dev scenarios (cal_tol 0.04, thr_tol 0.01).
+The held-out scenarios (eval/holdout_scenarios.py) were written after this point and run once.
+
+0bad6f41bb9216d7b2e7a2309161f7fc2f7dc6c4753b2d91d202d36b772d6601  fairaudit/data.py
+ae6fd4711a8bd37e018d2dcf1ff29d31c252d9ecc19a275e2e05c3f74dd34e13  fairaudit/models.py
+c9a5686facb8f38c87eb9e29235ae7537f0ca60f439adc3d622143b188841695  fairaudit/metrics.py
+059eaf3e88bc64e07c3b67a8f2852bfe3044640173e4e672b377d71598e0c6ed  fairaudit/audit.py
+e5468eb789dbe28ce2f375220459dd64b652555287a63f128dcd362d06033ce4  fairaudit/scenarios.py

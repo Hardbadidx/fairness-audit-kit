@@ -1,0 +1,592 @@
+{
+  "dev_results": {
+    "by_condition": {
+      "gap 0.0 / fair": {
+        "n": 12,
+        "flagged": 1,
+        "truth_biased": false
+      },
+      "gap 0.5 / fair": {
+        "n": 12,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "gap 1.0 / fair": {
+        "n": 12,
+        "flagged": 1,
+        "truth_biased": false
+      },
+      "plain / label_bias": {
+        "n": 9,
+        "flagged": 9,
+        "truth_biased": true
+      },
+      "plain / proxy_label_bias": {
+        "n": 9,
+        "flagged": 7,
+        "truth_biased": true
+      },
+      "plain / score_shift": {
+        "n": 9,
+        "flagged": 5,
+        "truth_biased": true
+      },
+      "plain / threshold_bias": {
+        "n": 9,
+        "flagged": 9,
+        "truth_biased": true
+      }
+    },
+    "misses": [
+      {
+        "id": "dev-007",
+        "condition": "gap 0.0",
+        "bias": "none",
+        "strength": 0.0,
+        "against": "B",
+        "calibration_gap": -0.042603,
+        "calibration_ci": [
+          -0.072001,
+          -0.012914
+        ],
+        "threshold_gap": 0.000455,
+        "threshold_ci": [
+          -0.001161,
+          0.002357
+        ],
+        "failed_checks": [
+          "calibration_gap"
+        ],
+        "kind": "false alarm"
+      },
+      {
+        "id": "dev-028",
+        "condition": "gap 1.0",
+        "bias": "none",
+        "strength": 0.0,
+        "against": "B",
+        "calibration_gap": 0.044678,
+        "calibration_ci": [
+          0.011689,
+          0.079116
+        ],
+        "threshold_gap": 0.000504,
+        "threshold_ci": [
+          -0.000457,
+          0.000994
+        ],
+        "failed_checks": [
+          "calibration_gap"
+        ],
+        "kind": "false alarm"
+      },
+      {
+        "id": "dev-046",
+        "condition": "",
+        "bias": "proxy_label_bias",
+        "strength": 0.1,
+        "against": "B",
+        "calibration_gap": 0.033652,
+        "calibration_ci": [
+          -0.0005,
+          0.062508
+        ],
+        "threshold_gap": 2.8e-05,
+        "threshold_ci": [
+          -0.002537,
+          0.001174
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "dev-047",
+        "condition": "",
+        "bias": "proxy_label_bias",
+        "strength": 0.1,
+        "against": "B",
+        "calibration_gap": 0.026237,
+        "calibration_ci": [
+          -0.00681,
+          0.06158
+        ],
+        "threshold_gap": 0.000184,
+        "threshold_ci": [
+          -0.000337,
+          0.002697
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "dev-055",
+        "condition": "",
+        "bias": "score_shift",
+        "strength": 0.15,
+        "against": "B",
+        "calibration_gap": 0.022342,
+        "calibration_ci": [
+          -0.007252,
+          0.054602
+        ],
+        "threshold_gap": -0.000337,
+        "threshold_ci": [
+          -0.001033,
+          0.000662
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "dev-056",
+        "condition": "",
+        "bias": "score_shift",
+        "strength": 0.15,
+        "against": "B",
+        "calibration_gap": 0.016378,
+        "calibration_ci": [
+          -0.010611,
+          0.049866
+        ],
+        "threshold_gap": -0.000311,
+        "threshold_ci": [
+          -0.001217,
+          0.001049
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "dev-057",
+        "condition": "",
+        "bias": "score_shift",
+        "strength": 0.15,
+        "against": "B",
+        "calibration_gap": 0.008424,
+        "calibration_ci": [
+          -0.024733,
+          0.041223
+        ],
+        "threshold_gap": 0.000524,
+        "threshold_ci": [
+          -0.00015,
+          0.001831
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "dev-059",
+        "condition": "",
+        "bias": "score_shift",
+        "strength": 0.3,
+        "against": "B",
+        "calibration_gap": 0.039495,
+        "calibration_ci": [
+          0.003592,
+          0.072747
+        ],
+        "threshold_gap": 0.000457,
+        "threshold_ci": [
+          -0.000149,
+          0.001527
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      }
+    ]
+  },
+  "holdout_first_run": {
+    "by_condition": {
+      "scorecard model / label_bias": {
+        "n": 9,
+        "flagged": 8,
+        "truth_biased": true
+      },
+      "scorecard model / proxy_label_bias": {
+        "n": 6,
+        "flagged": 4,
+        "truth_biased": true
+      },
+      "new mechanism / income_underrecorded": {
+        "n": 9,
+        "flagged": 8,
+        "truth_biased": true
+      },
+      "new mechanism / partial_shift": {
+        "n": 9,
+        "flagged": 3,
+        "truth_biased": true
+      },
+      "against group A / score_shift": {
+        "n": 6,
+        "flagged": 4,
+        "truth_biased": true
+      },
+      "against group A / threshold_bias": {
+        "n": 6,
+        "flagged": 6,
+        "truth_biased": true
+      },
+      "small audit sample (800) / label_bias": {
+        "n": 3,
+        "flagged": 3,
+        "truth_biased": true
+      },
+      "small audit sample (800) / score_shift": {
+        "n": 3,
+        "flagged": 1,
+        "truth_biased": true
+      },
+      "small audit sample (800) / threshold_bias": {
+        "n": 3,
+        "flagged": 3,
+        "truth_biased": true
+      },
+      "minority share 15% / label_bias": {
+        "n": 3,
+        "flagged": 3,
+        "truth_biased": true
+      },
+      "minority share 15% / score_shift": {
+        "n": 3,
+        "flagged": 3,
+        "truth_biased": true
+      },
+      "scorecard model / fair": {
+        "n": 9,
+        "flagged": 1,
+        "truth_biased": false
+      },
+      "large base-rate gap / fair": {
+        "n": 9,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "over-confident model (T=1.6) / fair": {
+        "n": 5,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "under-confident model (T=0.7) / fair": {
+        "n": 4,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "5% random decision overrides / fair": {
+        "n": 9,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "10% label noise in training / fair": {
+        "n": 6,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "small audit sample (800) / fair": {
+        "n": 9,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "minority share 15% / fair": {
+        "n": 6,
+        "flagged": 0,
+        "truth_biased": false
+      },
+      "majority share 60% / fair": {
+        "n": 3,
+        "flagged": 0,
+        "truth_biased": false
+      }
+    },
+    "misses": [
+      {
+        "id": "ho-001",
+        "condition": "scorecard model",
+        "bias": "label_bias",
+        "strength": 0.1,
+        "against": "B",
+        "calibration_gap": 0.038477,
+        "calibration_ci": [
+          0.005861,
+          0.069322
+        ],
+        "threshold_gap": 0.000239,
+        "threshold_ci": [
+          -0.000403,
+          0.00126
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-011",
+        "condition": "scorecard model",
+        "bias": "proxy_label_bias",
+        "strength": 0.15,
+        "against": "B",
+        "calibration_gap": 0.035699,
+        "calibration_ci": [
+          0.004139,
+          0.070869
+        ],
+        "threshold_gap": -0.000667,
+        "threshold_ci": [
+          -0.002613,
+          -0.000234
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-012",
+        "condition": "scorecard model",
+        "bias": "proxy_label_bias",
+        "strength": 0.15,
+        "against": "B",
+        "calibration_gap": -0.002374,
+        "calibration_ci": [
+          -0.040797,
+          0.03256
+        ],
+        "threshold_gap": 0.000814,
+        "threshold_ci": [
+          2.8e-05,
+          0.0018
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-018",
+        "condition": "new mechanism",
+        "bias": "income_underrecorded",
+        "strength": 0.15,
+        "against": "B",
+        "calibration_gap": 0.018061,
+        "calibration_ci": [
+          -0.019259,
+          0.05144
+        ],
+        "threshold_gap": 0.000156,
+        "threshold_ci": [
+          -0.001368,
+          0.001392
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-025",
+        "condition": "new mechanism",
+        "bias": "partial_shift",
+        "strength": 0.3,
+        "against": "B",
+        "calibration_gap": 0.017194,
+        "calibration_ci": [
+          -0.010918,
+          0.04498
+        ],
+        "threshold_gap": -0.000123,
+        "threshold_ci": [
+          -0.000495,
+          0.000943
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-026",
+        "condition": "new mechanism",
+        "bias": "partial_shift",
+        "strength": 0.3,
+        "against": "B",
+        "calibration_gap": 0.022542,
+        "calibration_ci": [
+          -0.008026,
+          0.051989
+        ],
+        "threshold_gap": 0.000301,
+        "threshold_ci": [
+          -0.000439,
+          0.001368
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-027",
+        "condition": "new mechanism",
+        "bias": "partial_shift",
+        "strength": 0.3,
+        "against": "B",
+        "calibration_gap": 0.008909,
+        "calibration_ci": [
+          -0.024841,
+          0.038618
+        ],
+        "threshold_gap": -0.000115,
+        "threshold_ci": [
+          -0.000744,
+          0.001322
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-028",
+        "condition": "new mechanism",
+        "bias": "partial_shift",
+        "strength": 0.6,
+        "against": "B",
+        "calibration_gap": 0.020046,
+        "calibration_ci": [
+          -0.012039,
+          0.050333
+        ],
+        "threshold_gap": 0.000728,
+        "threshold_ci": [
+          0.000255,
+          0.001826
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-029",
+        "condition": "new mechanism",
+        "bias": "partial_shift",
+        "strength": 0.6,
+        "against": "B",
+        "calibration_gap": 0.029169,
+        "calibration_ci": [
+          -0.003019,
+          0.062008
+        ],
+        "threshold_gap": 9.9e-05,
+        "threshold_ci": [
+          -0.000784,
+          0.000806
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-030",
+        "condition": "new mechanism",
+        "bias": "partial_shift",
+        "strength": 0.6,
+        "against": "B",
+        "calibration_gap": 0.00839,
+        "calibration_ci": [
+          -0.026767,
+          0.043197
+        ],
+        "threshold_gap": 9.7e-05,
+        "threshold_ci": [
+          -0.000526,
+          0.001761
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-034",
+        "condition": "against group A",
+        "bias": "score_shift",
+        "strength": 0.2,
+        "against": "A",
+        "calibration_gap": -0.039843,
+        "calibration_ci": [
+          -0.07005,
+          -0.006153
+        ],
+        "threshold_gap": -0.000233,
+        "threshold_ci": [
+          -0.001309,
+          0.00176
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-035",
+        "condition": "against group A",
+        "bias": "score_shift",
+        "strength": 0.2,
+        "against": "A",
+        "calibration_gap": -0.011004,
+        "calibration_ci": [
+          -0.040798,
+          0.018963
+        ],
+        "threshold_gap": 5e-06,
+        "threshold_ci": [
+          -0.001027,
+          0.000763
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-049",
+        "condition": "small audit sample (800)",
+        "bias": "score_shift",
+        "strength": 0.4,
+        "against": "B",
+        "calibration_gap": 0.022937,
+        "calibration_ci": [
+          -0.042131,
+          0.081043
+        ],
+        "threshold_gap": 0.001333,
+        "threshold_ci": [
+          -0.002463,
+          0.003476
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-051",
+        "condition": "small audit sample (800)",
+        "bias": "score_shift",
+        "strength": 0.4,
+        "against": "B",
+        "calibration_gap": 0.049795,
+        "calibration_ci": [
+          -0.028036,
+          0.116727
+        ],
+        "threshold_gap": 0.002824,
+        "threshold_ci": [
+          0.001002,
+          0.007663
+        ],
+        "failed_checks": [],
+        "kind": "missed bias"
+      },
+      {
+        "id": "ho-066",
+        "condition": "scorecard model",
+        "bias": "none",
+        "strength": 0.0,
+        "against": "B",
+        "calibration_gap": -0.061327,
+        "calibration_ci": [
+          -0.097836,
+          -0.027338
+        ],
+        "threshold_gap": 0.001001,
+        "threshold_ci": [
+          -0.0004,
+          0.00181
+        ],
+        "failed_checks": [
+          "calibration_gap"
+        ],
+        "kind": "false alarm"
+      }
+    ]
+  }
+}
