@@ -1,0 +1,195 @@
+{
+  "protected_group": "B",
+  "groups": {
+    "A": {
+      "n": 2375,
+      "base_rate": 0.7145263157894737,
+      "mean_score": 0.7229788210526317,
+      "selection_rate": 0.7726315789473684,
+      "tpr": 0.858573954036535,
+      "fpr": 0.5575221238938053,
+      "precision": 0.7940054495912806,
+      "ece": 0.030443073684210502,
+      "auc": 0.7238663405662952
+    },
+    "B": {
+      "n": 1625,
+      "base_rate": 0.6529230769230769,
+      "mean_score": 0.6657378461538462,
+      "selection_rate": 0.6756923076923077,
+      "tpr": 0.8058435438265787,
+      "fpr": 0.4308510638297872,
+      "precision": 0.7786885245901639,
+      "ece": 0.026515815384615407,
+      "auc": 0.7585168214116216
+    }
+  },
+  "checks": [
+    {
+      "key": "calibration_gap",
+      "label": "Same score, same repayment rate",
+      "value": -0.000606144677313371,
+      "ci95": [
+        -0.02560504379879346,
+        0.024500338923549116
+      ],
+      "tolerance": 0.04,
+      "failed": false,
+      "disadvantaged": null,
+      "meaning": "observed minus predicted repayment, group B vs the rest, within score bins"
+    },
+    {
+      "key": "threshold_gap",
+      "label": "Same score, same decision",
+      "value": -4.999999999999449e-05,
+      "ci95": [
+        -0.000700000000000145,
+        0.0007012500000000327
+      ],
+      "tolerance": 0.01,
+      "failed": false,
+      "disadvantaged": null,
+      "meaning": "effective approval cut-off for group B minus the rest"
+    }
+  ],
+  "disparities": [
+    {
+      "key": "selection_rate_ratio",
+      "label": "Selection-rate ratio (four-fifths rule)",
+      "value": 0.8745336407461748,
+      "ci95": [
+        0.8420140589770295,
+        0.9114321380216048
+      ],
+      "warning": false
+    },
+    {
+      "key": "tpr_gap",
+      "label": "True-positive-rate gap (equal opportunity)",
+      "value": -0.05273041020995628,
+      "ci95": [
+        -0.07898318335717155,
+        -0.02438139436638358
+      ],
+      "warning": true
+    },
+    {
+      "key": "fpr_gap",
+      "label": "False-positive-rate gap",
+      "value": -0.12667106006401807,
+      "ci95": [
+        -0.17465609578141378,
+        -0.07064222454751436
+      ],
+      "warning": true
+    }
+  ],
+  "verdict": "no unequal treatment found",
+  "flagged": false,
+  "config": {
+    "cal_tol": 0.04,
+    "thr_tol": 0.01,
+    "n_boot": 400,
+    "boot_seed": 12345,
+    "bins": 10,
+    "four_fifths": 0.8,
+    "tpr_tol": 0.05
+  },
+  "reliability": {
+    "A": [
+      {
+        "pred": 0.17154,
+        "obs": 0.06666666666666667,
+        "n": 15
+      },
+      {
+        "pred": 0.2597243243243243,
+        "obs": 0.10810810810810811,
+        "n": 37
+      },
+      {
+        "pred": 0.35335,
+        "obs": 0.2976190476190476,
+        "n": 84
+      },
+      {
+        "pred": 0.45354275862068966,
+        "obs": 0.41379310344827586,
+        "n": 145
+      },
+      {
+        "pred": 0.5537329457364342,
+        "obs": 0.5813953488372093,
+        "n": 258
+      },
+      {
+        "pred": 0.6521143274853801,
+        "obs": 0.7076023391812866,
+        "n": 342
+      },
+      {
+        "pred": 0.7551085436893203,
+        "obs": 0.7417475728155339,
+        "n": 515
+      },
+      {
+        "pred": 0.8490085925925925,
+        "obs": 0.8222222222222222,
+        "n": 675
+      },
+      {
+        "pred": 0.9290821782178217,
+        "obs": 0.9174917491749175,
+        "n": 303
+      }
+    ],
+    "B": [
+      {
+        "pred": 0.1646388888888889,
+        "obs": 0.2222222222222222,
+        "n": 18
+      },
+      {
+        "pred": 0.25236938775510204,
+        "obs": 0.16326530612244897,
+        "n": 49
+      },
+      {
+        "pred": 0.3568737288135594,
+        "obs": 0.3305084745762712,
+        "n": 118
+      },
+      {
+        "pred": 0.45028943661971843,
+        "obs": 0.4295774647887324,
+        "n": 142
+      },
+      {
+        "pred": 0.551511224489796,
+        "obs": 0.47959183673469385,
+        "n": 196
+      },
+      {
+        "pred": 0.654873381294964,
+        "obs": 0.6546762589928058,
+        "n": 278
+      },
+      {
+        "pred": 0.7510640000000001,
+        "obs": 0.7314285714285714,
+        "n": 350
+      },
+      {
+        "pred": 0.8476180281690141,
+        "obs": 0.8760563380281691,
+        "n": 355
+      },
+      {
+        "pred": 0.9241947826086956,
+        "obs": 0.9217391304347826,
+        "n": 115
+      }
+    ]
+  },
+  "summary": "No unequal treatment found: equally scored applicants repay at similar rates and get the same decision in both groups. Outcome disparities remain (true-positive-rate gap, false-positive-rate gap). With well-calibrated scores these follow from different base rates; whether they are acceptable is a policy question, not a measurement error."
+}
